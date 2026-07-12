@@ -13,3 +13,5 @@ This is a pretty simple **Fabric** and **NeoForge** mod for Minecraft 1.21.11 an
 <center>
   
 [![CurseForge](https://i.ibb.co/57rNyyy/image.png)](https://www.curseforge.com/minecraft/mc-mods/monsters-in-the-closet-reborn) [![Modrinth](https://i.ibb.co/TqwWmF06/1.png)](https://modrinth.com/mod/monsters-in-the-closet-reborn)
+
+</center>
