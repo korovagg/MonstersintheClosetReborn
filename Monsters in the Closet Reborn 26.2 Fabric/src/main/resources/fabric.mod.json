@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "monsters_in_the_closet_reborn",
+	"version": "${version}",
+	"name": "Monsters in the Closet Reborn",
+	"description": "Highlights the mobs that are preventing you from sleeping.",
+	"authors": [
+		"KoroWin",
+		"Minenash"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/monsters-in-the-closet-reborn",
+		"sources": "https://github.com/korovagg/MonstersintheClosetReborn",
+		"issues": "https://github.com/korovagg/MonstersintheClosetReborn/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/monsters_in_the_closet_reborn/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"win.korowin.monsters_in_the_closet_reborn.MonstersInTheClosetReborn"
+		],
+		"client": [
+			"win.korowin.monsters_in_the_closet_reborn.client.MonstersInTheClosetRebornClient"
+		]
+	},
+	"mixins": [
+		"monsters_in_the_closet_reborn.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25"
+	}
+}
