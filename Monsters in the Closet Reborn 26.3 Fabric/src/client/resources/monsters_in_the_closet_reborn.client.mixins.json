@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "win.korowin.monsters_in_the_closet_reborn.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"ChatListenerMixin",
+		"LocalPlayerMixin",
+		"MinecraftMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
