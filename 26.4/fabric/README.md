@@ -1,11 +1,22 @@
-# Monsters in the Closet Reborn
+# Monsters in the Closet Reborn (Fabric, Minecraft 26.4)
 
 Highlights the mobs that are preventing you from sleeping.
 
-## Setup
+This is a fork of the original [Monsters in the Closet](https://modrinth.com/mod/monsters-in-the-closet) mod, which is no longer receiving updates for new versions of Minecraft.
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+- [Modrinth](https://modrinth.com/mod/monsters-in-the-closet-reborn)
+- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/monsters-in-the-closet-reborn)
+
+## Building
+
+Requires JDK 25.
+
+```bash
+./gradlew build
+```
+
+The built jar can be found in `build/libs/`.
 
 ## License
 
-This mod is available under the MIT license.
+MIT
